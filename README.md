@@ -1,5 +1,7 @@
 # Vim3D gallery
 
+The gallery has moved to the [Constructive 3D Gallery](https://github.com/constructive-io/constructive-3d-gallery).
+
 Pictures and example scenes for [Vim3D](https://github.com/vim3d/vim3d). Nothing here is a model file: every
 picture was rendered from the scene beside it, a text file of a few lines.
 
